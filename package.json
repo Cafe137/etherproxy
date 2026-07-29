@@ -1,0 +1,27 @@
+{
+    "name": "etherproxy",
+    "version": "1.6.0",
+    "files": [
+        "dist",
+        "README.md"
+    ],
+    "bin": {
+        "etherproxy": "./dist/index.js"
+    },
+    "main": "dist/index.js",
+    "scripts": {
+        "build": "tsc",
+        "check": "tsc --noEmit"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "description": "",
+    "dependencies": {
+        "cafe-utility": "^33.11.0"
+    },
+    "devDependencies": {
+        "@types/node": "^24.10.0",
+        "typescript": "^5.9.3"
+    }
+}
